@@ -1,0 +1,29 @@
+{
+  "name": "switch-editor-theme",
+  "displayName": "Switch Editor Theme",
+  "description": "Pick a theme for the editor, separate from the rest of VS Code.",
+  "version": "0.1.0",
+  "publisher": "jezmck",
+  "author": "Jez McKean",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jezmck/switch-editor-theme.git"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "editorTheme.select",
+        "title": "Editor Theme: Select"
+      },
+      {
+        "command": "editorTheme.reset",
+        "title": "Editor Theme: Reset"
+      }
+    ]
+  }
+}
